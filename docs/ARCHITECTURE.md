@@ -1,7 +1,5 @@
 # Architecture Overview
 
-This document gives agents and new contributors a fast, accurate picture of gh-exhibit. Update it as the codebase evolves.
-
 `gh-exhibit` follows onion architecture. This document describes the layers, the dependency rule between them, and the boundary conventions that keep the rule meaningful. The behavior of the tool is specified in `docs/specs/README.md`.
 
 ## 1. Project Structure
